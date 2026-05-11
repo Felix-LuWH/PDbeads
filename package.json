@@ -1,0 +1,38 @@
+{
+  "name": "pdbeads",
+  "version": "0.1.0",
+  "private": true,
+  "description": "移动端拼豆图转换器：把照片一键转成拼豆像素图，支持自定义网格、色板与导出。",
+  "scripts": {
+    "dev": "uni",
+    "dev:h5": "uni",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build": "uni build",
+    "build:h5": "uni build",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "type-check": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-4030620241128001",
+    "@dcloudio/uni-app-plus": "3.0.0-4030620241128001",
+    "@dcloudio/uni-components": "3.0.0-4030620241128001",
+    "@dcloudio/uni-h5": "3.0.0-4030620241128001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-4030620241128001",
+    "colorlip": "^1.0.0",
+    "vue": "^3.4.21",
+    "vue-i18n": "^9.13.1"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.4.8",
+    "@dcloudio/uni-automator": "3.0.0-4030620241128001",
+    "@dcloudio/uni-cli-shared": "3.0.0-4030620241128001",
+    "@dcloudio/uni-stacktracey": "3.0.0-4030620241128001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-4030620241128001",
+    "@vue/runtime-core": "^3.4.21",
+    "@vue/tsconfig": "^0.5.1",
+    "sass": "^1.77.0",
+    "typescript": "^5.4.5",
+    "vite": "5.2.8",
+    "vue-tsc": "^1.8.27"
+  }
+}

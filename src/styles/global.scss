@@ -1,0 +1,78 @@
+// 全局基础样式：reset + 排版 + 通用工具类
+// 注意：uni-app H5 端默认会注入一些样式，这里只补必要 reset
+@use './tokens.scss' as *;
+
+page,
+html,
+body {
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: $font-stack;
+  font-size: var(--fs-md);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+// 滚动行为
+html { scroll-behavior: smooth; }
+
+// 文本工具
+.text-secondary { color: var(--c-text-secondary); }
+.text-tertiary  { color: var(--c-text-tertiary); }
+.text-strong    { font-weight: 600; }
+.text-tabular   { font-variant-numeric: tabular-nums; }
+
+// 卡片基础
+.card {
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--sh-1);
+}
+
+// 通用按钮基底（按钮组件内部还会再细化）
+.btn-base {
+  min-height: 44px;
+  padding: 0 var(--s-5);
+  border-radius: var(--r-md);
+  font-size: var(--fs-md);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  transition: transform var(--d-fast) var(--ease-out),
+              background-color var(--d-base) var(--ease-out),
+              box-shadow var(--d-base) var(--ease-out);
+  user-select: none;
+  cursor: pointer;
+  border: 0;
+}
+
+.btn-base:active { transform: scale(0.97); }
+
+// 尊重无障碍：减少动效
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+// uni-app H5 上的 page 容器
+uni-page-body {
+  background: var(--c-bg);
+  min-height: 100vh;
+  min-height: 100dvh;
+}

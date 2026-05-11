@@ -1,0 +1,35 @@
+{
+  "name": "PDbeads",
+  "appid": "__UNI__PDBEADS",
+  "description": "移动端拼豆图转换器",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    },
+    "modules": {},
+    "distribute": {
+      "android": { "permissions": [] },
+      "ios": {},
+      "sdkConfigs": {}
+    }
+  },
+  "h5": {
+    "title": "PDbeads · 拼豆图转换器",
+    "router": { "mode": "hash", "base": "./" },
+    "async": { "loading": "AsyncLoading", "error": "AsyncError", "delay": 200, "timeout": 60000 },
+    "devServer": { "https": false, "port": 5173 }
+  },
+  "mp-weixin": {
+    "appid": "wx0000000000000000",
+    "setting": { "urlCheck": false, "minified": true },
+    "usingComponents": true
+  },
+  "vueVersion": "3"
+}

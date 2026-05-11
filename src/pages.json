@@ -1,0 +1,21 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTextStyle": "black",
+        "navigationBarTitleText": "PDbeads",
+        "backgroundColor": "#FAFAFA",
+        "backgroundColorTop": "#FAFAFA",
+        "backgroundColorBottom": "#FAFAFA",
+        "enablePullDownRefresh": false
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTitleText": "PDbeads · 拼豆图转换器",
+    "backgroundColor": "#FAFAFA"
+  }
+}
